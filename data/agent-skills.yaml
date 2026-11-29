@@ -201,3 +201,9 @@ items:
   type: open-source
   github: wheresryan22/anatomy
   added: 2026-11-27
+- name: Fast Anything
+  url: https://www.npmjs.com/package/@el4cteo/fast-anything
+  desc: 'Don''t rewrite it in Rust. Rewrite the 5% that''s slow: profile your app, port the hot functions with your coding.'
+  type: open-source
+  github: EL4CTEO/fast-anything
+  added: 2026-11-29
