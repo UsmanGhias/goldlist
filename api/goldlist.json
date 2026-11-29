@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 501,
+  "total": 504,
   "categories": [
     {
       "slug": "jobs",
@@ -1710,6 +1710,15 @@
           "gold": false,
           "github": "heydamir/unslop",
           "added": "2026-11-28"
+        },
+        {
+          "name": "Pele",
+          "url": "https://pele.run",
+          "description": "Renders Mermaid diagrams faster than you'd run from a volcano!.",
+          "type": "free",
+          "gold": false,
+          "github": "obsidianmd/pele",
+          "added": "2026-11-29"
         }
       ]
     },
@@ -2790,6 +2799,15 @@
           "gold": false,
           "github": "wheresryan22/anatomy",
           "added": "2026-11-27"
+        },
+        {
+          "name": "Fast Anything",
+          "url": "https://www.npmjs.com/package/@el4cteo/fast-anything",
+          "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding.",
+          "type": "open-source",
+          "gold": false,
+          "github": "EL4CTEO/fast-anything",
+          "added": "2026-11-29"
         }
       ]
     },
@@ -3015,6 +3033,15 @@
           "gold": false,
           "github": "tangency-labs/solidcraft",
           "added": "2026-11-28"
+        },
+        {
+          "name": "Nod",
+          "url": "https://nod.n8n.io/",
+          "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real.",
+          "type": "open-source",
+          "gold": false,
+          "github": "n8n-io/nod",
+          "added": "2026-11-29"
         }
       ]
     },
