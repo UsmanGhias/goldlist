@@ -138,3 +138,9 @@ items:
     type: open-source
     github: tangency-labs/solidcraft
     added: 2026-11-28
+  - name: Nod
+    url: https://nod.n8n.io/
+    desc: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real.
+    type: open-source
+    github: n8n-io/nod
+    added: 2026-11-29

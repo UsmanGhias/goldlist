@@ -389,3 +389,9 @@ items:
   desc: A Claude skill that turns vibecoded, AI-looking UI into a designed interface.
   type: open-source
   added: 2026-11-28
+- name: Pele
+  url: https://pele.run
+  desc: Renders Mermaid diagrams faster than you'd run from a volcano!.
+  type: free
+  github: obsidianmd/pele
+  added: 2026-11-29
