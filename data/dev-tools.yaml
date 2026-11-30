@@ -395,3 +395,9 @@ items:
   type: free
   github: obsidianmd/pele
   added: 2026-11-29
+- name: Colibri
+  url: https://justvugg.github.io/colibri
+  desc: 'A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM.'
+  type: open-source
+  github: JustVugg/colibri
+  added: 2026-11-30
