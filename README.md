@@ -11,13 +11,13 @@
 <h3>Only the gold. Everything else is noise.</h3>
 
 <p>
-  <b>504 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
+  <b>505 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
   learning, building products, and staying secure. Sorted across 16 categories and verified every week.
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-504-d4af37?style=flat-square&labelColor=24292f)](#contents)
+[![Entries](https://img.shields.io/badge/entries-505-d4af37?style=flat-square&labelColor=24292f)](#contents)
 [![Gold picks](https://img.shields.io/badge/gold_picks-70-d4af37?style=flat-square&labelColor=24292f)](#gold-picks)
-[![Open source](https://img.shields.io/badge/open_source-367-2ea44f?style=flat-square&labelColor=24292f)](#contents)
+[![Open source](https://img.shields.io/badge/open_source-368-2ea44f?style=flat-square&labelColor=24292f)](#contents)
 [![Web Directory](https://img.shields.io/badge/web_directory-live-d4af37?style=flat-square&logo=googlechrome&logoColor=ffffff&labelColor=24292f)](https://goldlist-seven.vercel.app/)
 [![Weekly Check](https://img.shields.io/github/actions/workflow/status/UsmanGhias/goldlist/links.yml?label=links&style=flat-square&labelColor=24292f)](https://github.com/UsmanGhias/goldlist/actions/workflows/links.yml)
 [![Stars](https://img.shields.io/github/stars/UsmanGhias/goldlist?style=flat-square&logo=github&labelColor=24292f&color=d4af37)](https://github.com/UsmanGhias/goldlist/stargazers)
@@ -30,9 +30,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>504</h3><sub>verified resources</sub></td>
+<td align="center" width="25%"><h3>505</h3><sub>verified resources</sub></td>
 <td align="center" width="25%"><h3>16</h3><sub>curated topics</sub></td>
-<td align="center" width="25%"><h3>367</h3><sub>open-source repos</sub></td>
+<td align="center" width="25%"><h3>368</h3><sub>open-source repos</sub></td>
 <td align="center" width="25%"><h3>70</h3><sub>elite gold picks</sub></td>
 </tr>
 </table>
@@ -43,7 +43,7 @@
 
 <br><br>
 
-**[🔎 Search &amp; filter all 504 resources on the live website →](https://goldlist-seven.vercel.app/)**
+**[🔎 Search &amp; filter all 505 resources on the live website →](https://goldlist-seven.vercel.app/)**
 
 <sub>⭐ <b>Star this repository</b> to keep it one click away. Updated weekly.</sub>
 
@@ -540,6 +540,7 @@ The best of the best. If you only open a few links today, make it these.
 
 ## 🆕 Recently Added
 
+- **[Colibri](https://justvugg.github.io/colibri)**: A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-30</sub>
 - **[Pele](https://pele.run)**: Renders Mermaid diagrams faster than you'd run from a volcano!. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-29</sub>
 - **[Fast Anything](https://www.npmjs.com/package/@el4cteo/fast-anything)**: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding. <sub>[🧩 Skills](#agent-skills) · 2026-11-29</sub>
 - **[Nod](https://nod.n8n.io/)**: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real. <sub>[🔌 MCP](#mcp) · 2026-11-29</sub>
@@ -549,7 +550,6 @@ The best of the best. If you only open a few links today, make it these.
 - **[Deepinfer](https://github.com/deepseek-ai/DeepInfer)**: DeepInfer: High-performance, large-scale inference framework for DeepSeek models. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-27</sub>
 - **[Dsh Superagent Prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)**: Towards a More Autonomous Agent System. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-27</sub>
 - **[Anatomy](https://skills.wheresryan.sh/anatomy)**: An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. <sub>[🧩 Skills](#agent-skills) · 2026-11-27</sub>
-- **[Artex](https://github.com/BaaRai/ARTEX)**: Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed. <sub>[🔌 MCP](#mcp) · 2026-11-27</sub>
 
 <a id="contents"></a>
 
@@ -562,7 +562,7 @@ The best of the best. If you only open a few links today, make it these.
 | 🎓 | **[Scholarships & Research Funding](#scholarships)** | Funded master's, PhDs and fellowships, so you can study without paying for it. | 22 |
 | 📚 | **[Learning & Courses](#learning)** | Free courses and books that are as good as paid ones, often better. | 36 |
 | 🧑‍🎓 | **[Students & Programs](#students)** | Free licenses, credits and paid programs available only while you're a student or newcomer. | 16 |
-| 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 72 |
+| 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 73 |
 | 🤖 | **[AI Tools & Models](#ai-tools)** | Run models locally, build AI apps and automate your work. | 38 |
 | 🧠 | **[AI Coding Agents & Tools](#ai-coding)** | Terminal coding agents, spec-driven workflows and the tools that make Claude Code better. | 43 |
 | 🧩 | **[Claude & Agent Skills](#agent-skills)** | Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities. | 37 |
@@ -756,7 +756,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🛠️ Developer Tools & Free Tiers
 
 > Build, host and ship without a credit card.<br>
-> <sub>72 picks · 10 gold</sub>
+> <sub>73 picks · 10 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -832,6 +832,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://github.com/deepseek-ai.png?size=64" width="20" height="20"> | **[Dsh Superagent Prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** | Towards a More Autonomous Agent System. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/deepseek-ai/dsh-superagent-prototype?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/deepseek-ai/dsh-superagent-prototype) |
 | <img src="https://github.com/heydamir.png?size=64" width="20" height="20"> | **[Unslop](https://github.com/heydamir/unslop)** | A Claude skill that turns vibecoded, AI-looking UI into a designed interface. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/heydamir/unslop?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/heydamir/unslop) |
 | <img src="https://www.google.com/s2/favicons?domain=pele.run&sz=64" width="20" height="20"> | **[Pele](https://pele.run)** | Renders Mermaid diagrams faster than you'd run from a volcano!. | ![Free](https://img.shields.io/badge/Free-0969da?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/obsidianmd/pele?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/obsidianmd/pele) |
+| <img src="https://www.google.com/s2/favicons?domain=justvugg.github.io&sz=64" width="20" height="20"> | **[Colibri](https://justvugg.github.io/colibri)** | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/JustVugg/colibri?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/JustVugg/colibri) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 

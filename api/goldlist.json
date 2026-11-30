@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 504,
+  "total": 505,
   "categories": [
     {
       "slug": "jobs",
@@ -1719,6 +1719,15 @@
           "gold": false,
           "github": "obsidianmd/pele",
           "added": "2026-11-29"
+        },
+        {
+          "name": "Colibri",
+          "url": "https://justvugg.github.io/colibri",
+          "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM.",
+          "type": "open-source",
+          "gold": false,
+          "github": "JustVugg/colibri",
+          "added": "2026-11-30"
         }
       ]
     },
