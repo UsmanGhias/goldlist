@@ -401,3 +401,15 @@ items:
   type: open-source
   github: JustVugg/colibri
   added: 2026-11-30
+- name: Soundcraft
+  url: https://getartcraft.com/apps/soundcraft
+  desc: 'SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust.'
+  type: open-source
+  github: storytold/soundcraft
+  added: 2026-12-04
+- name: Net Merge
+  url: https://net-merge.org
+  desc: 'Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over.'
+  type: open-source
+  github: net-merge/net-merge
+  added: 2026-12-04
