@@ -160,3 +160,8 @@ items:
   desc: Complete Two-Factor Authentication for Django providing the easiest integration into most Django projects.
   type: open-source
   added: 2026-11-06
+- name: Clouds Against Humanity
+  url: https://github.com/ChiefGyk3D/Clouds-Against-Humanity
+  desc: Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud.
+  type: open-source
+  added: 2026-12-04
