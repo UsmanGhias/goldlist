@@ -11,13 +11,13 @@
 <h3>Only the gold. Everything else is noise.</h3>
 
 <p>
-  <b>508 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
+  <b>509 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
   learning, building products, and staying secure. Sorted across 16 categories and verified every week.
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-508-d4af37?style=flat-square&labelColor=24292f)](#contents)
+[![Entries](https://img.shields.io/badge/entries-509-d4af37?style=flat-square&labelColor=24292f)](#contents)
 [![Gold picks](https://img.shields.io/badge/gold_picks-70-d4af37?style=flat-square&labelColor=24292f)](#gold-picks)
-[![Open source](https://img.shields.io/badge/open_source-371-2ea44f?style=flat-square&labelColor=24292f)](#contents)
+[![Open source](https://img.shields.io/badge/open_source-372-2ea44f?style=flat-square&labelColor=24292f)](#contents)
 [![Web Directory](https://img.shields.io/badge/web_directory-live-d4af37?style=flat-square&logo=googlechrome&logoColor=ffffff&labelColor=24292f)](https://goldlist-seven.vercel.app/)
 [![Weekly Check](https://img.shields.io/github/actions/workflow/status/UsmanGhias/goldlist/links.yml?label=links&style=flat-square&labelColor=24292f)](https://github.com/UsmanGhias/goldlist/actions/workflows/links.yml)
 [![Stars](https://img.shields.io/github/stars/UsmanGhias/goldlist?style=flat-square&logo=github&labelColor=24292f&color=d4af37)](https://github.com/UsmanGhias/goldlist/stargazers)
@@ -30,9 +30,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>508</h3><sub>verified resources</sub></td>
+<td align="center" width="25%"><h3>509</h3><sub>verified resources</sub></td>
 <td align="center" width="25%"><h3>16</h3><sub>curated topics</sub></td>
-<td align="center" width="25%"><h3>371</h3><sub>open-source repos</sub></td>
+<td align="center" width="25%"><h3>372</h3><sub>open-source repos</sub></td>
 <td align="center" width="25%"><h3>70</h3><sub>elite gold picks</sub></td>
 </tr>
 </table>
@@ -43,7 +43,7 @@
 
 <br><br>
 
-**[🔎 Search &amp; filter all 508 resources on the live website →](https://goldlist-seven.vercel.app/)**
+**[🔎 Search &amp; filter all 509 resources on the live website →](https://goldlist-seven.vercel.app/)**
 
 <sub>⭐ <b>Star this repository</b> to keep it one click away. Updated weekly.</sub>
 
@@ -540,6 +540,7 @@ The best of the best. If you only open a few links today, make it these.
 
 ## 🆕 Recently Added
 
+- **[Gauzy](https://gauzy.co)**: Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. <sub>[🚀 Startups](#startups) · 2026-12-06</sub>
 - **[Soundcraft](https://getartcraft.com/apps/soundcraft)**: SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-04</sub>
 - **[Net Merge](https://net-merge.org)**: Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-04</sub>
 - **[Clouds Against Humanity](https://github.com/ChiefGyk3D/Clouds-Against-Humanity)**: Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud. <sub>[🔒 Privacy](#privacy-security) · 2026-12-04</sub>
@@ -549,7 +550,6 @@ The best of the best. If you only open a few links today, make it these.
 - **[Nod](https://nod.n8n.io/)**: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real. <sub>[🔌 MCP](#mcp) · 2026-11-29</sub>
 - **[Unslop](https://github.com/heydamir/unslop)**: A Claude skill that turns vibecoded, AI-looking UI into a designed interface. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-28</sub>
 - **[Solidcraft](https://solidcraft.io)**: SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. <sub>[🔌 MCP](#mcp) · 2026-11-28</sub>
-- **[Craft Anything](https://github.com/storytold/craft-anything)**: Craft Anything: understand how any software works, and craft your own. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-27</sub>
 
 <a id="contents"></a>
 
@@ -571,7 +571,7 @@ The best of the best. If you only open a few links today, make it these.
 | 🎬 | **[Video, Audio & Media](#media)** | Studio-grade editing, recording and stock media at zero cost. | 31 |
 | ⚡ | **[Productivity & Everyday Apps](#productivity)** | Notes, office apps and utilities, mostly open-source alternatives to paid apps. | 35 |
 | 🔬 | **[Research & Writing](#research)** | Find papers, manage references and write better, for students and researchers. | 19 |
-| 🚀 | **[Startups & Business](#startups)** | Launch and run a product, with free credits, analytics, CRM and support tools. | 28 |
+| 🚀 | **[Startups & Business](#startups)** | Launch and run a product, with free credits, analytics, CRM and support tools. | 29 |
 | 🔒 | **[Privacy & Security](#privacy-security)** | Protect your accounts, data and devices, and learn security hands-on. | 31 |
 
 **Legend:** ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) source code is public · ![Free](https://img.shields.io/badge/Free-0969da?style=flat-square) free to use · ![Free tier](https://img.shields.io/badge/Free%20tier-bf8700?style=flat-square) generous free tier, paid upgrades · 🏆 gold pick
@@ -1200,7 +1200,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🚀 Startups & Business
 
 > Launch and run a product, with free credits, analytics, CRM and support tools.<br>
-> <sub>28 picks · 3 gold</sub>
+> <sub>29 picks · 3 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -1232,6 +1232,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://github.com/nateherkai.png?size=64" width="20" height="20"> | **[Roast Room](https://github.com/nateherkai/roast-room)** | Live business decision debate simulator with 7 AI advisors in Claude Code. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/nateherkai/roast-room?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/nateherkai/roast-room) |
 | <img src="https://github.com/bagisto.png?size=64" width="20" height="20"> | **[Bagisto Mobile App](https://github.com/bagisto/opensource-ecommerce-mobile-app)** | Open-source Flutter mobile e-commerce application for the Bagisto ecosystem. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/bagisto/opensource-ecommerce-mobile-app?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/bagisto/opensource-ecommerce-mobile-app) |
 | <img src="https://github.com/HeyPuter.png?size=64" width="20" height="20"> | **[Everything](https://github.com/HeyPuter/everything)** | We're rebuilding and open-sourcing the world’s software from scratch. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/HeyPuter/everything?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/HeyPuter/everything) |
+| <img src="https://www.google.com/s2/favicons?domain=gauzy.co&sz=64" width="20" height="20"> | **[Gauzy](https://gauzy.co)** | Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/ever-co/gauzy?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/ever-co/gauzy) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 

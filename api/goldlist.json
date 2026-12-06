@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 508,
+  "total": 509,
   "categories": [
     {
       "slug": "jobs",
@@ -4428,6 +4428,15 @@
           "gold": false,
           "github": "HeyPuter/everything",
           "added": "2026-11-05"
+        },
+        {
+          "name": "Gauzy",
+          "url": "https://gauzy.co",
+          "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co.",
+          "type": "open-source",
+          "gold": false,
+          "github": "ever-co/gauzy",
+          "added": "2026-12-06"
         }
       ]
     },
