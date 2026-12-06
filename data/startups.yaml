@@ -153,3 +153,9 @@ items:
   desc: We're rebuilding and open-sourcing the world’s software from scratch.
   type: open-source
   added: 2026-11-05
+- name: Gauzy
+  url: https://gauzy.co
+  desc: Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co.
+  type: open-source
+  github: ever-co/gauzy
+  added: 2026-12-06
