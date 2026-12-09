@@ -210,3 +210,8 @@ items:
   type: open-source
   github: ai-openshell/openshell
   added: 2026-11-21
+- name: Orkas
+  url: https://github.com/Orkas-AI/Orkas
+  desc: Coordinate AI agents in a desktop workspace to turn project files into reports and slides.
+  type: open-source
+  added: 2026-12-09
