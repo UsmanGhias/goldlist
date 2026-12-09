@@ -207,3 +207,15 @@ items:
   type: open-source
   github: EL4CTEO/fast-anything
   added: 2026-11-29
+- name: Open Knowledge
+  url: https://openknowledge.ai
+  desc: Beautiful, AI-native markdown IDE and LLM wiki.
+  type: open-source
+  github: inkeep/open-knowledge
+  added: 2026-12-09
+- name: Skillevaluator
+  url: https://docs.nvidia.com/skills/skillevaluator/
+  desc: Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness.
+  type: open-source
+  github: NVIDIA/SkillEvaluator
+  added: 2026-12-09

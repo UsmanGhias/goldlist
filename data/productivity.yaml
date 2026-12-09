@@ -188,3 +188,9 @@ items:
     prose.
   type: open-source
   added: 2026-11-04
+- name: Rustyfiles
+  url: https://rustyfiles.com
+  desc: 'A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style.'
+  type: open-source
+  github: gelenmedya/rustyfiles
+  added: 2026-12-09
