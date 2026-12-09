@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 509,
+  "total": 512,
   "categories": [
     {
       "slug": "jobs",
@@ -2835,6 +2835,24 @@
           "gold": false,
           "github": "EL4CTEO/fast-anything",
           "added": "2026-11-29"
+        },
+        {
+          "name": "Open Knowledge",
+          "url": "https://openknowledge.ai",
+          "description": "Beautiful, AI-native markdown IDE and LLM wiki.",
+          "type": "open-source",
+          "gold": false,
+          "github": "inkeep/open-knowledge",
+          "added": "2026-12-09"
+        },
+        {
+          "name": "Skillevaluator",
+          "url": "https://docs.nvidia.com/skills/skillevaluator/",
+          "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness.",
+          "type": "open-source",
+          "gold": false,
+          "github": "NVIDIA/SkillEvaluator",
+          "added": "2026-12-09"
         }
       ]
     },
@@ -3987,6 +4005,15 @@
           "gold": false,
           "github": "petergyang/no-ai-slop",
           "added": "2026-11-04"
+        },
+        {
+          "name": "Rustyfiles",
+          "url": "https://rustyfiles.com",
+          "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style.",
+          "type": "open-source",
+          "gold": false,
+          "github": "gelenmedya/rustyfiles",
+          "added": "2026-12-09"
         }
       ]
     },
