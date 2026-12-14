@@ -219,3 +219,9 @@ items:
   type: open-source
   github: NVIDIA/SkillEvaluator
   added: 2026-12-09
+- name: Stickman Video Director
+  url: https://doorlessai.github.io/stickman-video-director/
+  desc: 'AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube.'
+  type: open-source
+  github: doorlessai/stickman-video-director
+  added: 2026-12-14
