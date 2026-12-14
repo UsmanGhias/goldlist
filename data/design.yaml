@@ -169,3 +169,9 @@ items:
   desc: Search and download 500,000+ free vector SVG icons and illustrations with CC0 license.
   type: free
   added: 2026-11-05
+- name: Kite (kite.new)
+  url: https://kite.new
+  desc: Design canvas where AI agents draw editable layers through a hosted MCP server, in the same file the team edits.
+  type: free-tier
+  github: kitedotnew/kite-agent-plugins
+  added: 2026-12-15
