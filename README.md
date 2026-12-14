@@ -11,13 +11,13 @@
 <h3>Only the gold. Everything else is noise.</h3>
 
 <p>
-  <b>512 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
+  <b>513 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
   learning, building products, and staying secure. Sorted across 16 categories and verified every week.
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-512-d4af37?style=flat-square&labelColor=24292f)](#contents)
+[![Entries](https://img.shields.io/badge/entries-513-d4af37?style=flat-square&labelColor=24292f)](#contents)
 [![Gold picks](https://img.shields.io/badge/gold_picks-70-d4af37?style=flat-square&labelColor=24292f)](#gold-picks)
-[![Open source](https://img.shields.io/badge/open_source-375-2ea44f?style=flat-square&labelColor=24292f)](#contents)
+[![Open source](https://img.shields.io/badge/open_source-376-2ea44f?style=flat-square&labelColor=24292f)](#contents)
 [![Web Directory](https://img.shields.io/badge/web_directory-live-d4af37?style=flat-square&logo=googlechrome&logoColor=ffffff&labelColor=24292f)](https://goldlist-seven.vercel.app/)
 [![Weekly Check](https://img.shields.io/github/actions/workflow/status/UsmanGhias/goldlist/links.yml?label=links&style=flat-square&labelColor=24292f)](https://github.com/UsmanGhias/goldlist/actions/workflows/links.yml)
 [![Stars](https://img.shields.io/github/stars/UsmanGhias/goldlist?style=flat-square&logo=github&labelColor=24292f&color=d4af37)](https://github.com/UsmanGhias/goldlist/stargazers)
@@ -30,9 +30,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>512</h3><sub>verified resources</sub></td>
+<td align="center" width="25%"><h3>513</h3><sub>verified resources</sub></td>
 <td align="center" width="25%"><h3>16</h3><sub>curated topics</sub></td>
-<td align="center" width="25%"><h3>375</h3><sub>open-source repos</sub></td>
+<td align="center" width="25%"><h3>376</h3><sub>open-source repos</sub></td>
 <td align="center" width="25%"><h3>70</h3><sub>elite gold picks</sub></td>
 </tr>
 </table>
@@ -43,7 +43,7 @@
 
 <br><br>
 
-**[🔎 Search &amp; filter all 512 resources on the live website →](https://goldlist-seven.vercel.app/)**
+**[🔎 Search &amp; filter all 513 resources on the live website →](https://goldlist-seven.vercel.app/)**
 
 <sub>⭐ <b>Star this repository</b> to keep it one click away. Updated weekly.</sub>
 
@@ -540,6 +540,7 @@ The best of the best. If you only open a few links today, make it these.
 
 ## 🆕 Recently Added
 
+- **[Stickman Video Director](https://doorlessai.github.io/stickman-video-director/)**: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube. <sub>[🧩 Skills](#agent-skills) · 2026-12-14</sub>
 - **[Open Knowledge](https://openknowledge.ai)**: Beautiful, AI-native markdown IDE and LLM wiki. <sub>[🧩 Skills](#agent-skills) · 2026-12-09</sub>
 - **[Skillevaluator](https://docs.nvidia.com/skills/skillevaluator/)**: Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness. <sub>[🧩 Skills](#agent-skills) · 2026-12-09</sub>
 - **[Rustyfiles](https://rustyfiles.com)**: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style. <sub>[⚡ Productivity](#productivity) · 2026-12-09</sub>
@@ -549,7 +550,6 @@ The best of the best. If you only open a few links today, make it these.
 - **[Clouds Against Humanity](https://github.com/ChiefGyk3D/Clouds-Against-Humanity)**: Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud. <sub>[🔒 Privacy](#privacy-security) · 2026-12-04</sub>
 - **[Colibri](https://justvugg.github.io/colibri)**: A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-30</sub>
 - **[Pele](https://pele.run)**: Renders Mermaid diagrams faster than you'd run from a volcano!. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-29</sub>
-- **[Fast Anything](https://www.npmjs.com/package/@el4cteo/fast-anything)**: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding. <sub>[🧩 Skills](#agent-skills) · 2026-11-29</sub>
 
 <a id="contents"></a>
 
@@ -565,7 +565,7 @@ The best of the best. If you only open a few links today, make it these.
 | 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 75 |
 | 🤖 | **[AI Tools & Models](#ai-tools)** | Run models locally, build AI apps and automate your work. | 38 |
 | 🧠 | **[AI Coding Agents & Tools](#ai-coding)** | Terminal coding agents, spec-driven workflows and the tools that make Claude Code better. | 43 |
-| 🧩 | **[Claude & Agent Skills](#agent-skills)** | Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities. | 39 |
+| 🧩 | **[Claude & Agent Skills](#agent-skills)** | Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities. | 40 |
 | 🔌 | **[MCP Servers](#mcp)** | Model Context Protocol servers that plug your AI agent into docs, browsers, GitHub, design files and databases. | 25 |
 | 🎨 | **[Design & UI](#design)** | Icons, fonts, photos and design tools that look premium and cost nothing. | 33 |
 | 🎬 | **[Video, Audio & Media](#media)** | Studio-grade editing, recording and stock media at zero cost. | 31 |
@@ -948,7 +948,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🧩 Claude & Agent Skills
 
 > Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities.<br>
-> <sub>39 picks · 4 gold</sub>
+> <sub>40 picks · 4 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -991,6 +991,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://www.google.com/s2/favicons?domain=www.npmjs.com&sz=64" width="20" height="20"> | **[Fast Anything](https://www.npmjs.com/package/@el4cteo/fast-anything)** | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/EL4CTEO/fast-anything?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/EL4CTEO/fast-anything) |
 | <img src="https://www.google.com/s2/favicons?domain=openknowledge.ai&sz=64" width="20" height="20"> | **[Open Knowledge](https://openknowledge.ai)** | Beautiful, AI-native markdown IDE and LLM wiki. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/inkeep/open-knowledge?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/inkeep/open-knowledge) |
 | <img src="https://www.google.com/s2/favicons?domain=docs.nvidia.com&sz=64" width="20" height="20"> | **[Skillevaluator](https://docs.nvidia.com/skills/skillevaluator/)** | Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/SkillEvaluator?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/NVIDIA/SkillEvaluator) |
+| <img src="https://www.google.com/s2/favicons?domain=doorlessai.github.io&sz=64" width="20" height="20"> | **[Stickman Video Director](https://doorlessai.github.io/stickman-video-director/)** | AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/doorlessai/stickman-video-director?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/doorlessai/stickman-video-director) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 

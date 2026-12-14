@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 512,
+  "total": 513,
   "categories": [
     {
       "slug": "jobs",
@@ -2853,6 +2853,15 @@
           "gold": false,
           "github": "NVIDIA/SkillEvaluator",
           "added": "2026-12-09"
+        },
+        {
+          "name": "Stickman Video Director",
+          "url": "https://doorlessai.github.io/stickman-video-director/",
+          "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube.",
+          "type": "open-source",
+          "gold": false,
+          "github": "doorlessai/stickman-video-director",
+          "added": "2026-12-14"
         }
       ]
     },
