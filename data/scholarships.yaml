@@ -62,6 +62,11 @@ items:
     url: https://www.turkiyeburslari.gov.tr
     desc: Turkish government scholarships covering tuition, housing and a monthly stipend.
     type: free
+
+  - name: Insurab Scholarship Deadlines Calendar
+    url: https://insurab.com/scholarship-deadlines-calendar/
+    desc: Month-by-month deadlines for fully funded scholarships, with open, expected and closed status.
+    type: free
   - name: Scholars4Dev
     url: https://www.scholars4dev.com
     desc: International scholarships for students from developing countries.
