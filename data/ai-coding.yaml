@@ -248,3 +248,9 @@ items:
   type: open-source
   github: HeyPuter/builder
   added: 2026-11-07
+- name: Openmontage
+  url: https://openmontage.video/
+  desc: Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns.
+  type: open-source
+  github: OpenMontageInc/OpenMontage
+  added: 2026-12-15
