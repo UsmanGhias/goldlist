@@ -11,13 +11,13 @@
 <h3>Only the gold. Everything else is noise.</h3>
 
 <p>
-  <b>513 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
+  <b>514 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
   learning, building products, and staying secure. Sorted across 16 categories and verified every week.
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-513-d4af37?style=flat-square&labelColor=24292f)](#contents)
+[![Entries](https://img.shields.io/badge/entries-514-d4af37?style=flat-square&labelColor=24292f)](#contents)
 [![Gold picks](https://img.shields.io/badge/gold_picks-70-d4af37?style=flat-square&labelColor=24292f)](#gold-picks)
-[![Open source](https://img.shields.io/badge/open_source-376-2ea44f?style=flat-square&labelColor=24292f)](#contents)
+[![Open source](https://img.shields.io/badge/open_source-377-2ea44f?style=flat-square&labelColor=24292f)](#contents)
 [![Web Directory](https://img.shields.io/badge/web_directory-live-d4af37?style=flat-square&logo=googlechrome&logoColor=ffffff&labelColor=24292f)](https://goldlist-seven.vercel.app/)
 [![Weekly Check](https://img.shields.io/github/actions/workflow/status/UsmanGhias/goldlist/links.yml?label=links&style=flat-square&labelColor=24292f)](https://github.com/UsmanGhias/goldlist/actions/workflows/links.yml)
 [![Stars](https://img.shields.io/github/stars/UsmanGhias/goldlist?style=flat-square&logo=github&labelColor=24292f&color=d4af37)](https://github.com/UsmanGhias/goldlist/stargazers)
@@ -30,9 +30,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>513</h3><sub>verified resources</sub></td>
+<td align="center" width="25%"><h3>514</h3><sub>verified resources</sub></td>
 <td align="center" width="25%"><h3>16</h3><sub>curated topics</sub></td>
-<td align="center" width="25%"><h3>376</h3><sub>open-source repos</sub></td>
+<td align="center" width="25%"><h3>377</h3><sub>open-source repos</sub></td>
 <td align="center" width="25%"><h3>70</h3><sub>elite gold picks</sub></td>
 </tr>
 </table>
@@ -43,7 +43,7 @@
 
 <br><br>
 
-**[🔎 Search &amp; filter all 513 resources on the live website →](https://goldlist-seven.vercel.app/)**
+**[🔎 Search &amp; filter all 514 resources on the live website →](https://goldlist-seven.vercel.app/)**
 
 <sub>⭐ <b>Star this repository</b> to keep it one click away. Updated weekly.</sub>
 
@@ -540,6 +540,7 @@ The best of the best. If you only open a few links today, make it these.
 
 ## 🆕 Recently Added
 
+- **[Openmontage](https://openmontage.video/)**: Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-15</sub>
 - **[Stickman Video Director](https://doorlessai.github.io/stickman-video-director/)**: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube. <sub>[🧩 Skills](#agent-skills) · 2026-12-14</sub>
 - **[Open Knowledge](https://openknowledge.ai)**: Beautiful, AI-native markdown IDE and LLM wiki. <sub>[🧩 Skills](#agent-skills) · 2026-12-09</sub>
 - **[Skillevaluator](https://docs.nvidia.com/skills/skillevaluator/)**: Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness. <sub>[🧩 Skills](#agent-skills) · 2026-12-09</sub>
@@ -549,7 +550,6 @@ The best of the best. If you only open a few links today, make it these.
 - **[Net Merge](https://net-merge.org)**: Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-04</sub>
 - **[Clouds Against Humanity](https://github.com/ChiefGyk3D/Clouds-Against-Humanity)**: Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud. <sub>[🔒 Privacy](#privacy-security) · 2026-12-04</sub>
 - **[Colibri](https://justvugg.github.io/colibri)**: A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-30</sub>
-- **[Pele](https://pele.run)**: Renders Mermaid diagrams faster than you'd run from a volcano!. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-11-29</sub>
 
 <a id="contents"></a>
 
@@ -564,7 +564,7 @@ The best of the best. If you only open a few links today, make it these.
 | 🧑‍🎓 | **[Students & Programs](#students)** | Free licenses, credits and paid programs available only while you're a student or newcomer. | 16 |
 | 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 75 |
 | 🤖 | **[AI Tools & Models](#ai-tools)** | Run models locally, build AI apps and automate your work. | 38 |
-| 🧠 | **[AI Coding Agents & Tools](#ai-coding)** | Terminal coding agents, spec-driven workflows and the tools that make Claude Code better. | 43 |
+| 🧠 | **[AI Coding Agents & Tools](#ai-coding)** | Terminal coding agents, spec-driven workflows and the tools that make Claude Code better. | 44 |
 | 🧩 | **[Claude & Agent Skills](#agent-skills)** | Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities. | 40 |
 | 🔌 | **[MCP Servers](#mcp)** | Model Context Protocol servers that plug your AI agent into docs, browsers, GitHub, design files and databases. | 25 |
 | 🎨 | **[Design & UI](#design)** | Icons, fonts, photos and design tools that look premium and cost nothing. | 33 |
@@ -893,7 +893,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🧠 AI Coding Agents & Tools
 
 > Terminal coding agents, spec-driven workflows and the tools that make Claude Code better.<br>
-> <sub>43 picks · 6 gold</sub>
+> <sub>44 picks · 6 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -940,6 +940,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://github.com/pingdotgg.png?size=64" width="20" height="20"> | **[T3 Code](https://github.com/pingdotgg/t3code)** | Full-stack web application scaffolding and agentic code generator by Theo. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/pingdotgg/t3code?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/pingdotgg/t3code) |
 | <img src="https://www.google.com/s2/favicons?domain=cleanyour.tv&sz=64" width="20" height="20"> | **[Cleanyourtv](https://cleanyour.tv)** | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. | ![Free](https://img.shields.io/badge/Free-0969da?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/Gathin23/cleanyourtv) |
 | <img src="https://www.google.com/s2/favicons?domain=builder.puter.com&sz=64" width="20" height="20"> | **[Builder](https://builder.puter.com)** | AI Builder For Creating Sites and Apps! An open-source alternative to Lovable, Replit, v0, and similar platforms. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/HeyPuter/builder?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/HeyPuter/builder) |
+| <img src="https://www.google.com/s2/favicons?domain=openmontage.video&sz=64" width="20" height="20"> | **[Openmontage](https://openmontage.video/)** | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/OpenMontageInc/OpenMontage?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/OpenMontageInc/OpenMontage) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 

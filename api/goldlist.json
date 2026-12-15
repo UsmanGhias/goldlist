@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 513,
+  "total": 514,
   "categories": [
     {
       "slug": "jobs",
@@ -2493,6 +2493,15 @@
           "gold": false,
           "github": "HeyPuter/builder",
           "added": "2026-11-07"
+        },
+        {
+          "name": "Openmontage",
+          "url": "https://openmontage.video/",
+          "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns.",
+          "type": "open-source",
+          "gold": false,
+          "github": "OpenMontageInc/OpenMontage",
+          "added": "2026-12-15"
         }
       ]
     },
