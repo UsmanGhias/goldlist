@@ -254,3 +254,8 @@ items:
   type: open-source
   github: OpenMontageInc/OpenMontage
   added: 2026-12-15
+- name: Tokeneconomizer
+  url: https://github.com/microsoft/TokenEconomizer
+  desc: Experience-Driven Black-Box Cost Control for Coding Agents.
+  type: open-source
+  added: 2026-12-16
