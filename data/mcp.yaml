@@ -144,3 +144,8 @@ items:
     type: open-source
     github: n8n-io/nod
     added: 2026-11-29
+  - name: Health Vietnam
+    url: https://github.com/healthvietnam/healthvietnam.com
+    desc: Free zero-auth clinical MCP server & 5 SKILL.md skills covering 37 WHO/Asia-Pacific health calculators in 8 languages.
+    type: free
+    added: 2026-12-16
