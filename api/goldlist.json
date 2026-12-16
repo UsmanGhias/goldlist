@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 514,
+  "total": 517,
   "categories": [
     {
       "slug": "jobs",
@@ -1746,6 +1746,24 @@
           "gold": false,
           "github": "net-merge/net-merge",
           "added": "2026-12-04"
+        },
+        {
+          "name": "Effectcraft",
+          "url": "https://getartcraft.com/apps/effectcraft",
+          "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust.",
+          "type": "open-source",
+          "gold": false,
+          "github": "storytold/effectcraft",
+          "added": "2026-12-16"
+        },
+        {
+          "name": "Billion Context",
+          "url": "https://github.com/ranxianglei/billion-context",
+          "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K.",
+          "type": "free",
+          "gold": false,
+          "github": "ranxianglei/billion-context",
+          "added": "2026-12-16"
         }
       ]
     },
@@ -2502,6 +2520,15 @@
           "gold": false,
           "github": "OpenMontageInc/OpenMontage",
           "added": "2026-12-15"
+        },
+        {
+          "name": "Tokeneconomizer",
+          "url": "https://github.com/microsoft/TokenEconomizer",
+          "description": "Experience-Driven Black-Box Cost Control for Coding Agents.",
+          "type": "open-source",
+          "gold": false,
+          "github": "microsoft/TokenEconomizer",
+          "added": "2026-12-16"
         }
       ]
     },
