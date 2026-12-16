@@ -413,3 +413,14 @@ items:
   type: open-source
   github: net-merge/net-merge
   added: 2026-12-04
+- name: Effectcraft
+  url: https://getartcraft.com/apps/effectcraft
+  desc: 'EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust.'
+  type: open-source
+  github: storytold/effectcraft
+  added: 2026-12-16
+- name: Billion Context
+  url: https://github.com/ranxianglei/billion-context
+  desc: A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K.
+  type: free
+  added: 2026-12-16
