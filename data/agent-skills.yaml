@@ -225,3 +225,9 @@ items:
   type: open-source
   github: doorlessai/stickman-video-director
   added: 2026-12-14
+- name: Openknowledge
+  url: https://openknowledge.com
+  desc: Beautiful, AI-native markdown IDE and LLM wiki.
+  type: open-source
+  github: inkeep/openknowledge
+  added: 2026-12-18
