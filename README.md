@@ -11,13 +11,13 @@
 <h3>Only the gold. Everything else is noise.</h3>
 
 <p>
-  <b>517 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
+  <b>519 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
   learning, building products, and staying secure. Sorted across 16 categories and verified every week.
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-517-d4af37?style=flat-square&labelColor=24292f)](#contents)
+[![Entries](https://img.shields.io/badge/entries-519-d4af37?style=flat-square&labelColor=24292f)](#contents)
 [![Gold picks](https://img.shields.io/badge/gold_picks-70-d4af37?style=flat-square&labelColor=24292f)](#gold-picks)
-[![Open source](https://img.shields.io/badge/open_source-379-2ea44f?style=flat-square&labelColor=24292f)](#contents)
+[![Open source](https://img.shields.io/badge/open_source-381-2ea44f?style=flat-square&labelColor=24292f)](#contents)
 [![Web Directory](https://img.shields.io/badge/web_directory-live-d4af37?style=flat-square&logo=googlechrome&logoColor=ffffff&labelColor=24292f)](https://goldlist-seven.vercel.app/)
 [![Weekly Check](https://img.shields.io/github/actions/workflow/status/UsmanGhias/goldlist/links.yml?label=links&style=flat-square&labelColor=24292f)](https://github.com/UsmanGhias/goldlist/actions/workflows/links.yml)
 [![Stars](https://img.shields.io/github/stars/UsmanGhias/goldlist?style=flat-square&logo=github&labelColor=24292f&color=d4af37)](https://github.com/UsmanGhias/goldlist/stargazers)
@@ -30,9 +30,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>517</h3><sub>verified resources</sub></td>
+<td align="center" width="25%"><h3>519</h3><sub>verified resources</sub></td>
 <td align="center" width="25%"><h3>16</h3><sub>curated topics</sub></td>
-<td align="center" width="25%"><h3>379</h3><sub>open-source repos</sub></td>
+<td align="center" width="25%"><h3>381</h3><sub>open-source repos</sub></td>
 <td align="center" width="25%"><h3>70</h3><sub>elite gold picks</sub></td>
 </tr>
 </table>
@@ -43,7 +43,7 @@
 
 <br><br>
 
-**[🔎 Search &amp; filter all 517 resources on the live website →](https://goldlist-seven.vercel.app/)**
+**[🔎 Search &amp; filter all 519 resources on the live website →](https://goldlist-seven.vercel.app/)**
 
 <sub>⭐ <b>Star this repository</b> to keep it one click away. Updated weekly.</sub>
 
@@ -540,6 +540,8 @@ The best of the best. If you only open a few links today, make it these.
 
 ## 🆕 Recently Added
 
+- **[Magpie](https://usemagpie.ai)**: Pool every plan you pay for , Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more , and use them in any. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-18</sub>
+- **[Openknowledge](https://openknowledge.com)**: Beautiful, AI-native markdown IDE and LLM wiki. <sub>[🧩 Skills](#agent-skills) · 2026-12-18</sub>
 - **[Effectcraft](https://getartcraft.com/apps/effectcraft)**: EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-16</sub>
 - **[Billion Context](https://github.com/ranxianglei/billion-context)**: A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-16</sub>
 - **[Tokeneconomizer](https://github.com/microsoft/TokenEconomizer)**: Experience-Driven Black-Box Cost Control for Coding Agents. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-16</sub>
@@ -548,8 +550,6 @@ The best of the best. If you only open a few links today, make it these.
 - **[Open Knowledge](https://openknowledge.ai)**: Beautiful, AI-native markdown IDE and LLM wiki. <sub>[🧩 Skills](#agent-skills) · 2026-12-09</sub>
 - **[Skillevaluator](https://docs.nvidia.com/skills/skillevaluator/)**: Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness. <sub>[🧩 Skills](#agent-skills) · 2026-12-09</sub>
 - **[Rustyfiles](https://rustyfiles.com)**: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style. <sub>[⚡ Productivity](#productivity) · 2026-12-09</sub>
-- **[Gauzy](https://gauzy.co)**: Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. <sub>[🚀 Startups](#startups) · 2026-12-06</sub>
-- **[Soundcraft](https://getartcraft.com/apps/soundcraft)**: SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-04</sub>
 
 <a id="contents"></a>
 
@@ -564,8 +564,8 @@ The best of the best. If you only open a few links today, make it these.
 | 🧑‍🎓 | **[Students & Programs](#students)** | Free licenses, credits and paid programs available only while you're a student or newcomer. | 16 |
 | 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 77 |
 | 🤖 | **[AI Tools & Models](#ai-tools)** | Run models locally, build AI apps and automate your work. | 38 |
-| 🧠 | **[AI Coding Agents & Tools](#ai-coding)** | Terminal coding agents, spec-driven workflows and the tools that make Claude Code better. | 45 |
-| 🧩 | **[Claude & Agent Skills](#agent-skills)** | Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities. | 40 |
+| 🧠 | **[AI Coding Agents & Tools](#ai-coding)** | Terminal coding agents, spec-driven workflows and the tools that make Claude Code better. | 46 |
+| 🧩 | **[Claude & Agent Skills](#agent-skills)** | Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities. | 41 |
 | 🔌 | **[MCP Servers](#mcp)** | Model Context Protocol servers that plug your AI agent into docs, browsers, GitHub, design files and databases. | 25 |
 | 🎨 | **[Design & UI](#design)** | Icons, fonts, photos and design tools that look premium and cost nothing. | 33 |
 | 🎬 | **[Video, Audio & Media](#media)** | Studio-grade editing, recording and stock media at zero cost. | 31 |
@@ -895,7 +895,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🧠 AI Coding Agents & Tools
 
 > Terminal coding agents, spec-driven workflows and the tools that make Claude Code better.<br>
-> <sub>45 picks · 6 gold</sub>
+> <sub>46 picks · 6 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -944,6 +944,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://www.google.com/s2/favicons?domain=builder.puter.com&sz=64" width="20" height="20"> | **[Builder](https://builder.puter.com)** | AI Builder For Creating Sites and Apps! An open-source alternative to Lovable, Replit, v0, and similar platforms. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/HeyPuter/builder?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/HeyPuter/builder) |
 | <img src="https://www.google.com/s2/favicons?domain=openmontage.video&sz=64" width="20" height="20"> | **[Openmontage](https://openmontage.video/)** | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/OpenMontageInc/OpenMontage?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/OpenMontageInc/OpenMontage) |
 | <img src="https://github.com/microsoft.png?size=64" width="20" height="20"> | **[Tokeneconomizer](https://github.com/microsoft/TokenEconomizer)** | Experience-Driven Black-Box Cost Control for Coding Agents. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/microsoft/TokenEconomizer?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/microsoft/TokenEconomizer) |
+| <img src="https://www.google.com/s2/favicons?domain=usemagpie.ai&sz=64" width="20" height="20"> | **[Magpie](https://usemagpie.ai)** | Pool every plan you pay for , Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more , and use them in any. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/yetone/magpie?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/yetone/magpie) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -952,7 +953,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🧩 Claude & Agent Skills
 
 > Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities.<br>
-> <sub>40 picks · 4 gold</sub>
+> <sub>41 picks · 4 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -996,6 +997,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://www.google.com/s2/favicons?domain=openknowledge.ai&sz=64" width="20" height="20"> | **[Open Knowledge](https://openknowledge.ai)** | Beautiful, AI-native markdown IDE and LLM wiki. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/inkeep/open-knowledge?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/inkeep/open-knowledge) |
 | <img src="https://www.google.com/s2/favicons?domain=docs.nvidia.com&sz=64" width="20" height="20"> | **[Skillevaluator](https://docs.nvidia.com/skills/skillevaluator/)** | Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/SkillEvaluator?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/NVIDIA/SkillEvaluator) |
 | <img src="https://www.google.com/s2/favicons?domain=doorlessai.github.io&sz=64" width="20" height="20"> | **[Stickman Video Director](https://doorlessai.github.io/stickman-video-director/)** | AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/doorlessai/stickman-video-director?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/doorlessai/stickman-video-director) |
+| <img src="https://www.google.com/s2/favicons?domain=openknowledge.com&sz=64" width="20" height="20"> | **[Openknowledge](https://openknowledge.com)** | Beautiful, AI-native markdown IDE and LLM wiki. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/inkeep/openknowledge?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/inkeep/openknowledge) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 

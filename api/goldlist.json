@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 517,
+  "total": 519,
   "categories": [
     {
       "slug": "jobs",
@@ -2529,6 +2529,15 @@
           "gold": false,
           "github": "microsoft/TokenEconomizer",
           "added": "2026-12-16"
+        },
+        {
+          "name": "Magpie",
+          "url": "https://usemagpie.ai",
+          "description": "Pool every plan you pay for , Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more , and use them in any.",
+          "type": "open-source",
+          "gold": false,
+          "github": "yetone/magpie",
+          "added": "2026-12-18"
         }
       ]
     },
@@ -2898,6 +2907,15 @@
           "gold": false,
           "github": "doorlessai/stickman-video-director",
           "added": "2026-12-14"
+        },
+        {
+          "name": "Openknowledge",
+          "url": "https://openknowledge.com",
+          "description": "Beautiful, AI-native markdown IDE and LLM wiki.",
+          "type": "open-source",
+          "gold": false,
+          "github": "inkeep/openknowledge",
+          "added": "2026-12-18"
         }
       ]
     },
