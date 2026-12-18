@@ -259,3 +259,9 @@ items:
   desc: Experience-Driven Black-Box Cost Control for Coding Agents.
   type: open-source
   added: 2026-12-16
+- name: Magpie
+  url: https://usemagpie.ai
+  desc: Pool every plan you pay for , Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more , and use them in any.
+  type: open-source
+  github: yetone/magpie
+  added: 2026-12-18
