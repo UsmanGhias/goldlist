@@ -165,3 +165,9 @@ items:
   desc: Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud.
   type: open-source
   added: 2026-12-04
+- name: Codex Security
+  url: https://developers.openai.com/codex/security
+  desc: OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm.
+  type: open-source
+  github: openai/codex-security
+  added: 2026-12-26

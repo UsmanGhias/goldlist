@@ -424,3 +424,15 @@ items:
   desc: A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K.
   type: free
   added: 2026-12-16
+- name: Freehand
+  url: https://microsoft.github.io/FreeHand/
+  desc: 'The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back.'
+  type: open-source
+  github: microsoft/FreeHand
+  added: 2026-12-26
+- name: Octop
+  url: https://octop.cloud
+  desc: A smarter, self-hosted AI assistant , multi-user, multi-agent.
+  type: open-source
+  github: TencentCloud/Octop
+  added: 2026-12-26
