@@ -11,13 +11,13 @@
 <h3>Only the gold. Everything else is noise.</h3>
 
 <p>
-  <b>519 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
+  <b>522 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
   learning, building products, and staying secure. Sorted across 16 categories and verified every week.
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-519-d4af37?style=flat-square&labelColor=24292f)](#contents)
+[![Entries](https://img.shields.io/badge/entries-522-d4af37?style=flat-square&labelColor=24292f)](#contents)
 [![Gold picks](https://img.shields.io/badge/gold_picks-70-d4af37?style=flat-square&labelColor=24292f)](#gold-picks)
-[![Open source](https://img.shields.io/badge/open_source-381-2ea44f?style=flat-square&labelColor=24292f)](#contents)
+[![Open source](https://img.shields.io/badge/open_source-384-2ea44f?style=flat-square&labelColor=24292f)](#contents)
 [![Web Directory](https://img.shields.io/badge/web_directory-live-d4af37?style=flat-square&logo=googlechrome&logoColor=ffffff&labelColor=24292f)](https://goldlist-seven.vercel.app/)
 [![Weekly Check](https://img.shields.io/github/actions/workflow/status/UsmanGhias/goldlist/links.yml?label=links&style=flat-square&labelColor=24292f)](https://github.com/UsmanGhias/goldlist/actions/workflows/links.yml)
 [![Stars](https://img.shields.io/github/stars/UsmanGhias/goldlist?style=flat-square&logo=github&labelColor=24292f&color=d4af37)](https://github.com/UsmanGhias/goldlist/stargazers)
@@ -30,9 +30,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>519</h3><sub>verified resources</sub></td>
+<td align="center" width="25%"><h3>522</h3><sub>verified resources</sub></td>
 <td align="center" width="25%"><h3>16</h3><sub>curated topics</sub></td>
-<td align="center" width="25%"><h3>381</h3><sub>open-source repos</sub></td>
+<td align="center" width="25%"><h3>384</h3><sub>open-source repos</sub></td>
 <td align="center" width="25%"><h3>70</h3><sub>elite gold picks</sub></td>
 </tr>
 </table>
@@ -43,7 +43,7 @@
 
 <br><br>
 
-**[🔎 Search &amp; filter all 519 resources on the live website →](https://goldlist-seven.vercel.app/)**
+**[🔎 Search &amp; filter all 522 resources on the live website →](https://goldlist-seven.vercel.app/)**
 
 <sub>⭐ <b>Star this repository</b> to keep it one click away. Updated weekly.</sub>
 
@@ -540,6 +540,9 @@ The best of the best. If you only open a few links today, make it these.
 
 ## 🆕 Recently Added
 
+- **[Freehand](https://microsoft.github.io/FreeHand/)**: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-26</sub>
+- **[Octop](https://octop.cloud)**: A smarter, self-hosted AI assistant , multi-user, multi-agent. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-26</sub>
+- **[Codex Security](https://developers.openai.com/codex/security)**: OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm. <sub>[🔒 Privacy](#privacy-security) · 2026-12-26</sub>
 - **[Magpie](https://usemagpie.ai)**: Pool every plan you pay for , Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more , and use them in any. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-18</sub>
 - **[Openknowledge](https://openknowledge.com)**: Beautiful, AI-native markdown IDE and LLM wiki. <sub>[🧩 Skills](#agent-skills) · 2026-12-18</sub>
 - **[Effectcraft](https://getartcraft.com/apps/effectcraft)**: EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-16</sub>
@@ -547,9 +550,6 @@ The best of the best. If you only open a few links today, make it these.
 - **[Tokeneconomizer](https://github.com/microsoft/TokenEconomizer)**: Experience-Driven Black-Box Cost Control for Coding Agents. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-16</sub>
 - **[Openmontage](https://openmontage.video/)**: Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-15</sub>
 - **[Stickman Video Director](https://doorlessai.github.io/stickman-video-director/)**: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube. <sub>[🧩 Skills](#agent-skills) · 2026-12-14</sub>
-- **[Open Knowledge](https://openknowledge.ai)**: Beautiful, AI-native markdown IDE and LLM wiki. <sub>[🧩 Skills](#agent-skills) · 2026-12-09</sub>
-- **[Skillevaluator](https://docs.nvidia.com/skills/skillevaluator/)**: Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness. <sub>[🧩 Skills](#agent-skills) · 2026-12-09</sub>
-- **[Rustyfiles](https://rustyfiles.com)**: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style. <sub>[⚡ Productivity](#productivity) · 2026-12-09</sub>
 
 <a id="contents"></a>
 
@@ -562,7 +562,7 @@ The best of the best. If you only open a few links today, make it these.
 | 🎓 | **[Scholarships & Research Funding](#scholarships)** | Funded master's, PhDs and fellowships, so you can study without paying for it. | 22 |
 | 📚 | **[Learning & Courses](#learning)** | Free courses and books that are as good as paid ones, often better. | 36 |
 | 🧑‍🎓 | **[Students & Programs](#students)** | Free licenses, credits and paid programs available only while you're a student or newcomer. | 16 |
-| 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 77 |
+| 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 79 |
 | 🤖 | **[AI Tools & Models](#ai-tools)** | Run models locally, build AI apps and automate your work. | 38 |
 | 🧠 | **[AI Coding Agents & Tools](#ai-coding)** | Terminal coding agents, spec-driven workflows and the tools that make Claude Code better. | 46 |
 | 🧩 | **[Claude & Agent Skills](#agent-skills)** | Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities. | 41 |
@@ -572,7 +572,7 @@ The best of the best. If you only open a few links today, make it these.
 | ⚡ | **[Productivity & Everyday Apps](#productivity)** | Notes, office apps and utilities, mostly open-source alternatives to paid apps. | 36 |
 | 🔬 | **[Research & Writing](#research)** | Find papers, manage references and write better, for students and researchers. | 19 |
 | 🚀 | **[Startups & Business](#startups)** | Launch and run a product, with free credits, analytics, CRM and support tools. | 29 |
-| 🔒 | **[Privacy & Security](#privacy-security)** | Protect your accounts, data and devices, and learn security hands-on. | 31 |
+| 🔒 | **[Privacy & Security](#privacy-security)** | Protect your accounts, data and devices, and learn security hands-on. | 32 |
 
 **Legend:** ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) source code is public · ![Free](https://img.shields.io/badge/Free-0969da?style=flat-square) free to use · ![Free tier](https://img.shields.io/badge/Free%20tier-bf8700?style=flat-square) generous free tier, paid upgrades · 🏆 gold pick
 
@@ -756,7 +756,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🛠️ Developer Tools & Free Tiers
 
 > Build, host and ship without a credit card.<br>
-> <sub>77 picks · 10 gold</sub>
+> <sub>79 picks · 10 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -837,6 +837,8 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://www.google.com/s2/favicons?domain=net-merge.org&sz=64" width="20" height="20"> | **[Net Merge](https://net-merge.org)** | Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/net-merge/net-merge?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/net-merge/net-merge) |
 | <img src="https://www.google.com/s2/favicons?domain=getartcraft.com&sz=64" width="20" height="20"> | **[Effectcraft](https://getartcraft.com/apps/effectcraft)** | EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/storytold/effectcraft?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/storytold/effectcraft) |
 | <img src="https://github.com/ranxianglei.png?size=64" width="20" height="20"> | **[Billion Context](https://github.com/ranxianglei/billion-context)** | A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K. | ![Free](https://img.shields.io/badge/Free-0969da?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/ranxianglei/billion-context?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/ranxianglei/billion-context) |
+| <img src="https://www.google.com/s2/favicons?domain=microsoft.github.io&sz=64" width="20" height="20"> | **[Freehand](https://microsoft.github.io/FreeHand/)** | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/microsoft/FreeHand?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/microsoft/FreeHand) |
+| <img src="https://www.google.com/s2/favicons?domain=octop.cloud&sz=64" width="20" height="20"> | **[Octop](https://octop.cloud)** | A smarter, self-hosted AI assistant , multi-user, multi-agent. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/TencentCloud/Octop?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/TencentCloud/Octop) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -1251,7 +1253,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🔒 Privacy & Security
 
 > Protect your accounts, data and devices, and learn security hands-on.<br>
-> <sub>31 picks · 3 gold</sub>
+> <sub>32 picks · 3 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -1286,6 +1288,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://github.com/WebBreacher.png?size=64" width="20" height="20"> | **[WhatsMyName](https://github.com/WebBreacher/WhatsMyName)** | OSINT username reconnaissance tool searching across 700+ websites and platforms. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/WebBreacher/WhatsMyName?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/WebBreacher/WhatsMyName) |
 | <img src="https://github.com/jazzband.png?size=64" width="20" height="20"> | **[Django Two Factor Auth](https://github.com/jazzband/django-two-factor-auth)** | Complete Two-Factor Authentication for Django providing the easiest integration into most Django projects. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/jazzband/django-two-factor-auth?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/jazzband/django-two-factor-auth) |
 | <img src="https://github.com/ChiefGyk3D.png?size=64" width="20" height="20"> | **[Clouds Against Humanity](https://github.com/ChiefGyk3D/Clouds-Against-Humanity)** | Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/ChiefGyk3D/Clouds-Against-Humanity?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/ChiefGyk3D/Clouds-Against-Humanity) |
+| <img src="https://www.google.com/s2/favicons?domain=developers.openai.com&sz=64" width="20" height="20"> | **[Codex Security](https://developers.openai.com/codex/security)** | OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/openai/codex-security?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/openai/codex-security) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
