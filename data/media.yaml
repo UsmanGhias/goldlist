@@ -169,3 +169,8 @@ items:
   desc: Automated engine generating short-form videos with narration and visuals.
   type: open-source
   added: 2026-11-04
+- name: SoundboardTap
+  url: https://soundboardtap.com/meme-soundboard
+  desc: Instant zero-latency browser soundboard with 376 synthesized sound presets, keyboard hotkeys, and client-side 16-bit WAV export with no signup.
+  type: free
+  added: 2026-12-27
