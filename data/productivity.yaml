@@ -194,3 +194,8 @@ items:
   type: open-source
   github: gelenmedya/rustyfiles
   added: 2026-12-09
+- name: SpinWheelSocial
+  url: https://spinwheelsocial.com/wheel-of-names
+  desc: Free no-login 3D random name and decision wheel spinner using Web Crypto rejection sampling with classroom presets and OBS overlay mode.
+  type: free
+  added: 2026-12-27
