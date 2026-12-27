@@ -210,3 +210,8 @@ items:
   type: open-source
   github: ai-openshell/openshell
   added: 2026-11-21
+- name: AITools
+  url: https://allaitools.app/
+  desc: Searchable directory of 130+ AI apps and foundation models across 18 categories with pricing and free-tier filters.
+  type: free
+  added: 2026-12-27
