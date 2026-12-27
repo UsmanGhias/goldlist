@@ -193,3 +193,8 @@ items:
   desc: Comprehensive dataset of 1,324 fitness exercises with animated thumbnails.
   type: open-source
   added: 2026-11-04
+- name: GradeCalculator.top
+  url: https://gradecalculator.top/final-grade-calculator
+  desc: Client-side weighted grade, final exam, GPA, and curve calculators with instant results and no account or cookies.
+  type: free
+  added: 2026-12-27
