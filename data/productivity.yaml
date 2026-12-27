@@ -194,3 +194,8 @@ items:
   type: open-source
   github: gelenmedya/rustyfiles
   added: 2026-12-09
+- name: True Cost Calculator (Is It Worth Buying)
+  url: https://isitworthbuying.org/tools/true-cost-calculator/
+  desc: Browser-local 3-year ownership cost, hidden upsell, and cost-per-use calculator for evaluating D2C consumer gear.
+  type: free
+  added: 2026-12-27
