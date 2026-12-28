@@ -193,3 +193,8 @@ items:
   desc: Comprehensive dataset of 1,324 fitness exercises with animated thumbnails.
   type: open-source
   added: 2026-11-04
+- name: Smartest Country Games
+  url: https://smartestcountrygames.com/
+  desc: Free interactive world geography and country-ranking trivia games with daily challenges and global IQ/literacy datasets.
+  type: free
+  added: 2026-12-28
