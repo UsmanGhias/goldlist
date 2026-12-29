@@ -1,7 +1,7 @@
 {
   "name": "GoldList",
   "repository": "https://github.com/UsmanGhias/goldlist",
-  "total": 522,
+  "total": 526,
   "categories": [
     {
       "slug": "jobs",
@@ -1782,6 +1782,15 @@
           "gold": false,
           "github": "TencentCloud/Octop",
           "added": "2026-12-26"
+        },
+        {
+          "name": "Kiri",
+          "url": "https://runkiri.com",
+          "description": "A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough.",
+          "type": "open-source",
+          "gold": false,
+          "github": "libracoder/kiri",
+          "added": "2026-12-29"
         }
       ]
     },
@@ -3168,6 +3177,24 @@
           "gold": false,
           "github": "n8n-io/nod",
           "added": "2026-11-29"
+        },
+        {
+          "name": "Freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any.",
+          "type": "open-source",
+          "gold": false,
+          "github": "walidboulanouar/freefall",
+          "added": "2026-12-29"
+        },
+        {
+          "name": "Sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling.",
+          "type": "open-source",
+          "gold": false,
+          "github": "wrong-nebula/sculta",
+          "added": "2026-12-29"
         }
       ]
     },
@@ -3762,6 +3789,15 @@
           "gold": false,
           "github": "ATH-MaaS/Pixelle-Video",
           "added": "2026-11-04"
+        },
+        {
+          "name": "Editor",
+          "url": "https://opencut.app",
+          "description": "The open-source CapCut alternative.",
+          "type": "open-source",
+          "gold": false,
+          "github": "OpenCut-app/editor",
+          "added": "2026-12-29"
         }
       ]
     },

@@ -11,13 +11,13 @@
 <h3>Only the gold. Everything else is noise.</h3>
 
 <p>
-  <b>522 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
+  <b>526 hand-picked free and open-source resources</b> for finding jobs, AI coding, winning scholarships,<br>
   learning, building products, and staying secure. Sorted across 16 categories and verified every week.
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-522-d4af37?style=flat-square&labelColor=24292f)](#contents)
+[![Entries](https://img.shields.io/badge/entries-526-d4af37?style=flat-square&labelColor=24292f)](#contents)
 [![Gold picks](https://img.shields.io/badge/gold_picks-70-d4af37?style=flat-square&labelColor=24292f)](#gold-picks)
-[![Open source](https://img.shields.io/badge/open_source-384-2ea44f?style=flat-square&labelColor=24292f)](#contents)
+[![Open source](https://img.shields.io/badge/open_source-388-2ea44f?style=flat-square&labelColor=24292f)](#contents)
 [![Web Directory](https://img.shields.io/badge/web_directory-live-d4af37?style=flat-square&logo=googlechrome&logoColor=ffffff&labelColor=24292f)](https://goldlist-seven.vercel.app/)
 [![Weekly Check](https://img.shields.io/github/actions/workflow/status/UsmanGhias/goldlist/links.yml?label=links&style=flat-square&labelColor=24292f)](https://github.com/UsmanGhias/goldlist/actions/workflows/links.yml)
 [![Stars](https://img.shields.io/github/stars/UsmanGhias/goldlist?style=flat-square&logo=github&labelColor=24292f&color=d4af37)](https://github.com/UsmanGhias/goldlist/stargazers)
@@ -30,9 +30,9 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>522</h3><sub>verified resources</sub></td>
+<td align="center" width="25%"><h3>526</h3><sub>verified resources</sub></td>
 <td align="center" width="25%"><h3>16</h3><sub>curated topics</sub></td>
-<td align="center" width="25%"><h3>384</h3><sub>open-source repos</sub></td>
+<td align="center" width="25%"><h3>388</h3><sub>open-source repos</sub></td>
 <td align="center" width="25%"><h3>70</h3><sub>elite gold picks</sub></td>
 </tr>
 </table>
@@ -43,7 +43,7 @@
 
 <br><br>
 
-**[🔎 Search &amp; filter all 522 resources on the live website →](https://goldlist-seven.vercel.app/)**
+**[🔎 Search &amp; filter all 526 resources on the live website →](https://goldlist-seven.vercel.app/)**
 
 <sub>⭐ <b>Star this repository</b> to keep it one click away. Updated weekly.</sub>
 
@@ -540,16 +540,16 @@ The best of the best. If you only open a few links today, make it these.
 
 ## 🆕 Recently Added
 
+- **[Kiri](https://runkiri.com)**: A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-29</sub>
+- **[Freefall](https://github.com/walidboulanouar/freefall)**: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any. <sub>[🔌 MCP](#mcp) · 2026-12-29</sub>
+- **[Sculta](https://github.com/wrong-nebula/sculta)**: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling. <sub>[🔌 MCP](#mcp) · 2026-12-29</sub>
+- **[Editor](https://opencut.app)**: The open-source CapCut alternative. <sub>[🎬 Media](#media) · 2026-12-29</sub>
 - **[Freehand](https://microsoft.github.io/FreeHand/)**: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-26</sub>
 - **[Octop](https://octop.cloud)**: A smarter, self-hosted AI assistant , multi-user, multi-agent. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-26</sub>
 - **[Codex Security](https://developers.openai.com/codex/security)**: OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm. <sub>[🔒 Privacy](#privacy-security) · 2026-12-26</sub>
 - **[Magpie](https://usemagpie.ai)**: Pool every plan you pay for , Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more , and use them in any. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-18</sub>
 - **[Openknowledge](https://openknowledge.com)**: Beautiful, AI-native markdown IDE and LLM wiki. <sub>[🧩 Skills](#agent-skills) · 2026-12-18</sub>
 - **[Effectcraft](https://getartcraft.com/apps/effectcraft)**: EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-16</sub>
-- **[Billion Context](https://github.com/ranxianglei/billion-context)**: A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K. <sub>[🛠️ Dev Tools](#dev-tools) · 2026-12-16</sub>
-- **[Tokeneconomizer](https://github.com/microsoft/TokenEconomizer)**: Experience-Driven Black-Box Cost Control for Coding Agents. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-16</sub>
-- **[Openmontage](https://openmontage.video/)**: Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns. <sub>[🧠 AI Coding](#ai-coding) · 2026-12-15</sub>
-- **[Stickman Video Director](https://doorlessai.github.io/stickman-video-director/)**: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube. <sub>[🧩 Skills](#agent-skills) · 2026-12-14</sub>
 
 <a id="contents"></a>
 
@@ -562,13 +562,13 @@ The best of the best. If you only open a few links today, make it these.
 | 🎓 | **[Scholarships & Research Funding](#scholarships)** | Funded master's, PhDs and fellowships, so you can study without paying for it. | 22 |
 | 📚 | **[Learning & Courses](#learning)** | Free courses and books that are as good as paid ones, often better. | 36 |
 | 🧑‍🎓 | **[Students & Programs](#students)** | Free licenses, credits and paid programs available only while you're a student or newcomer. | 16 |
-| 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 79 |
+| 🛠️ | **[Developer Tools & Free Tiers](#dev-tools)** | Build, host and ship without a credit card. | 80 |
 | 🤖 | **[AI Tools & Models](#ai-tools)** | Run models locally, build AI apps and automate your work. | 38 |
 | 🧠 | **[AI Coding Agents & Tools](#ai-coding)** | Terminal coding agents, spec-driven workflows and the tools that make Claude Code better. | 46 |
 | 🧩 | **[Claude & Agent Skills](#agent-skills)** | Drop-in skills and plugins that give Claude Code, Codex, Gemini CLI and Antigravity new abilities. | 41 |
-| 🔌 | **[MCP Servers](#mcp)** | Model Context Protocol servers that plug your AI agent into docs, browsers, GitHub, design files and databases. | 25 |
+| 🔌 | **[MCP Servers](#mcp)** | Model Context Protocol servers that plug your AI agent into docs, browsers, GitHub, design files and databases. | 27 |
 | 🎨 | **[Design & UI](#design)** | Icons, fonts, photos and design tools that look premium and cost nothing. | 33 |
-| 🎬 | **[Video, Audio & Media](#media)** | Studio-grade editing, recording and stock media at zero cost. | 31 |
+| 🎬 | **[Video, Audio & Media](#media)** | Studio-grade editing, recording and stock media at zero cost. | 32 |
 | ⚡ | **[Productivity & Everyday Apps](#productivity)** | Notes, office apps and utilities, mostly open-source alternatives to paid apps. | 36 |
 | 🔬 | **[Research & Writing](#research)** | Find papers, manage references and write better, for students and researchers. | 19 |
 | 🚀 | **[Startups & Business](#startups)** | Launch and run a product, with free credits, analytics, CRM and support tools. | 29 |
@@ -756,7 +756,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🛠️ Developer Tools & Free Tiers
 
 > Build, host and ship without a credit card.<br>
-> <sub>79 picks · 10 gold</sub>
+> <sub>80 picks · 10 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -839,6 +839,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://github.com/ranxianglei.png?size=64" width="20" height="20"> | **[Billion Context](https://github.com/ranxianglei/billion-context)** | A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K. | ![Free](https://img.shields.io/badge/Free-0969da?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/ranxianglei/billion-context?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/ranxianglei/billion-context) |
 | <img src="https://www.google.com/s2/favicons?domain=microsoft.github.io&sz=64" width="20" height="20"> | **[Freehand](https://microsoft.github.io/FreeHand/)** | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/microsoft/FreeHand?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/microsoft/FreeHand) |
 | <img src="https://www.google.com/s2/favicons?domain=octop.cloud&sz=64" width="20" height="20"> | **[Octop](https://octop.cloud)** | A smarter, self-hosted AI assistant , multi-user, multi-agent. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/TencentCloud/Octop?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/TencentCloud/Octop) |
+| <img src="https://www.google.com/s2/favicons?domain=runkiri.com&sz=64" width="20" height="20"> | **[Kiri](https://runkiri.com)** | A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/libracoder/kiri?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/libracoder/kiri) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -1008,7 +1009,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🔌 MCP Servers
 
 > Model Context Protocol servers that plug your AI agent into docs, browsers, GitHub, design files and databases.<br>
-> <sub>25 picks · 4 gold</sub>
+> <sub>27 picks · 4 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -1037,6 +1038,8 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://github.com/BaaRai.png?size=64" width="20" height="20"> | **[Artex](https://github.com/BaaRai/ARTEX)** | Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/BaaRai/ARTEX?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/BaaRai/ARTEX) |
 | <img src="https://www.google.com/s2/favicons?domain=solidcraft.io&sz=64" width="20" height="20"> | **[Solidcraft](https://solidcraft.io)** | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/tangency-labs/solidcraft?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/tangency-labs/solidcraft) |
 | <img src="https://www.google.com/s2/favicons?domain=nod.n8n.io&sz=64" width="20" height="20"> | **[Nod](https://nod.n8n.io/)** | Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/n8n-io/nod?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/n8n-io/nod) |
+| <img src="https://github.com/walidboulanouar.png?size=64" width="20" height="20"> | **[Freefall](https://github.com/walidboulanouar/freefall)** | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/walidboulanouar/freefall?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/walidboulanouar/freefall) |
+| <img src="https://github.com/wrong-nebula.png?size=64" width="20" height="20"> | **[Sculta](https://github.com/wrong-nebula/sculta)** | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/wrong-nebula/sculta?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/wrong-nebula/sculta) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -1090,7 +1093,7 @@ The best of the best. If you only open a few links today, make it these.
 ## 🎬 Video, Audio & Media
 
 > Studio-grade editing, recording and stock media at zero cost.<br>
-> <sub>31 picks · 5 gold</sub>
+> <sub>32 picks · 5 gold</sub>
 
 | | Resource | Why it's gold | Type | GitHub |
 | :-: | :--- | :--- | :-- | :-- |
@@ -1125,6 +1128,7 @@ The best of the best. If you only open a few links today, make it these.
 | <img src="https://github.com/kaomei.png?size=64" width="20" height="20"> | **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | Generate multi-style animated stickman explainer videos directly from scripts. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/kaomei/stickman-video-director) |
 | <img src="https://github.com/Anil-matcha.png?size=64" width="20" height="20"> | **[Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI)** | Open-source suite for generative video and image generation pipelines. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/Anil-matcha/Open-Generative-AI?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/Anil-matcha/Open-Generative-AI) |
 | <img src="https://github.com/ATH-MaaS.png?size=64" width="20" height="20"> | **[Pixelle Video](https://github.com/ATH-MaaS/Pixelle-Video)** | Automated engine generating short-form videos with narration and visuals. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/ATH-MaaS/Pixelle-Video?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/ATH-MaaS/Pixelle-Video) |
+| <img src="https://www.google.com/s2/favicons?domain=opencut.app&sz=64" width="20" height="20"> | **[Editor](https://opencut.app)** | The open-source CapCut alternative. | ![Open source](https://img.shields.io/badge/Open%20source-2ea44f?style=flat-square) | [![GitHub stars](https://img.shields.io/github/stars/OpenCut-app/editor?style=flat-square&logo=github&label=&labelColor=1f2328&color=d4af37)](https://github.com/OpenCut-app/editor) |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
