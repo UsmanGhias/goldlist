@@ -144,3 +144,13 @@ items:
     type: open-source
     github: n8n-io/nod
     added: 2026-11-29
+  - name: Freefall
+    url: https://github.com/walidboulanouar/freefall
+    desc: 'The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any.'
+    type: open-source
+    added: 2026-12-29
+  - name: Sculta
+    url: https://github.com/wrong-nebula/sculta
+    desc: 'A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling.'
+    type: open-source
+    added: 2026-12-29

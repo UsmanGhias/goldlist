@@ -436,3 +436,9 @@ items:
   type: open-source
   github: TencentCloud/Octop
   added: 2026-12-26
+- name: Kiri
+  url: https://runkiri.com
+  desc: A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough.
+  type: open-source
+  github: libracoder/kiri
+  added: 2026-12-29
