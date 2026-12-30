@@ -194,3 +194,8 @@ items:
   type: open-source
   github: gelenmedya/rustyfiles
   added: 2026-12-09
+- name: Bunny Sign PDF
+  url: https://sign.bunnypdf.com/sign-pdf/
+  desc: Draw a visible signature on a PDF and save a copy in the browser without uploading the document.
+  type: free
+  added: 2026-12-30
