@@ -436,6 +436,11 @@ items:
   type: open-source
   github: TencentCloud/Octop
   added: 2026-12-26
+- name: Zipline
+  url: https://zipline.fast
+  desc: Run GitHub Actions jobs on bigger Linux machines, with 12,000 free vCPU-minutes every month.
+  type: free-tier
+  added: 2027-01-01
 - name: Kiri
   url: https://runkiri.com
   desc: A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough.
